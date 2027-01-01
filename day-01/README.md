@@ -1,10 +1,10 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built: I built a simple SOC Alert Queue using Python. It reads security alerts from a JSON file and organizes them based on their severity and alert rules. It helps to understand how many security alerts are present and which types of alerts need attention.
 
-What it printed: ...
+What it printed: The program displayed the company name, city, set number, and day. It showed a total of 12 security alerts. Out of these, 1 was high severity, 6 were medium severity, and 5 were low severity. It also displayed the first alert and grouped the alerts based on their rules and severity.
 
-What I learned: ...
+What I learned: I learned how to use Python to read JSON files and analyze security alert data. I also understood how to count and group alerts using the Counter function. This activity helped me understand how SOC analysts organize and monitor security alerts based on their severity.
 
 ![output](output_day1.png)
 
