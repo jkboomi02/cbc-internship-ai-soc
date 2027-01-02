@@ -1,10 +1,10 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built: I built a Python program to detect brute-force login attempts by checking multiple failed sign-in attempts from the same IP address within 10 minutes.
 
-What it printed: ...
+What it printed: It detected that the IP address 203.0.113.231 had 40 failed sign-in attempts within 10 minutes. It also showed 2 normal failed attempts and identified 1 suspicious IP address.
 
-What I learned: ...
+What I learned:  I learned how to use Python to analyze login logs, count failed login attempts, identify suspicious IP addresses, and understand how brute-force attacks can be detected in cybersecurity.
 
 ![output](output_day3.png)
 
