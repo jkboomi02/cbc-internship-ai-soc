@@ -1,10 +1,10 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built: I built a Python-based SOC alert triage program that assigns scores to security alerts based on their severity, host importance, and blocklisted sources. It helps identify which alerts need attention first.
 
-What it printed: ...
+What it printed: It printed the top 5 security alerts that need to be investigated first, along with their scores, time, rule, host, and source IP address. It also displayed a summary showing that 5 out of 12 alerts were low-score noise.
 
-What I learned: ...
+What I learned: I learned how SOC analysts prioritize security alerts based on their risk level. I also understood how Python can help sort alerts, identify important threats, and reduce unnecessary alerts so that analysts can focus on the most important issues.
 
 ![output](output_day2.png)
 
